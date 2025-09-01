@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purdue University - Info</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <!-- Downloaded Branding Logo and Web Fonts from (https://marcom.purdue.edu/toolbox/cms/) -->
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+    <link href="https://www.purdue.edu/purdue/fonts/united-sans/united-sans.css" rel="stylesheet" />
+    <link href="https://use.typekit.net/ghc8hdz.css" rel="stylesheet" />
+    <script src="./js/carousel.js" defer></script>
+    <style>
+        /* Media Query for Request Page - Vertical Layout Under 1200px */
+        @media screen and (max-width: 800px) {
+            .content-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            article,
+            aside {
+                flex: none;
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .slide {
+                margin-left: 10%;
+                margin-top: 2%;
+                height: 300px;
+            }
+
+            .tooltip img {
+                width: 500px;
+                height: 80%;
+            }
+
+            .tooltip .tooltiptext {
+                width: 120px;
+                margin-left: -100px;
+                font-size: 12px;
+                padding: 8px;
+            }
+
+            /* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+            .col-25,
+            .col-75,
+            input[type=submit] {
+                width: 100%;
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <img class=purdueUniversityLogo src="./images/purdue-logo.png" alt="Purdue University Logo">
+            <h1>Old Gold & Black Requests</h1>
+        </header>
+        <nav>
+            <!-- Branding Logo -->
+            <img class="oldPete" src="./images/purduepete.jpg" alt="Old Pete">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="request.html">Request</a></li>
+            </ul>
+        </nav>
+        <div class="content-container">
+            <article>
+                <h1 style="text-align: center;">Purdue Information Requests</h1>
+                <div class="slidesWrapper">
+                    <!-- Slideshow container -->
+                    <!-- Carousel items will be injected here by JavaScript -->
+                    <div style="margin-top: 9%;" class="slide">
+                        <div class="tooltip">
+                            <img style="margin-left: -4%;" src="./images/request1.jpg" alt="Career Opportunities">
+                            <span style="height: 45px;" class="tooltip tooltiptext">Career Opportunities</span>
+                        </div>
+
+                        <div class="tooltip">
+                            <img style="margin-left: -4%;" src="./images/request2.jpg"
+                                alt="Parent & Family Information">
+                            <span style="height: 45px;" class="tooltip tooltiptext">Parent & Family Information</span>
+                        </div>
+
+                        <div class="tooltip">
+                            <img style="margin-left: -4%;" src="./images/request3.jpg" alt="Career Success">
+                            <span class="tooltip tooltiptext">Career Success</span>
+                        </div>
+
+                        <!-- <div style="margin-top: 9%;" class="slide">
+                        <img style="padding-right: 0px; margin-left: -10%; margin-right: 160px;"
+                            src="./images/request1.jpg" alt="Career Opportunities" title="Career Opportunities">
+
+                        <img style="padding-right: 0px; margin-right: 159px;" src="./images/request2.jpg"
+                            alt="Parent & Family Information" title="Parent & Family Information">
+
+                        <img style="padding-right: 0px;" src="./images/request3.jpg" alt="Career Success" title="Career Success"> -->
+                    </div>
+                    <button class="prev btn"><</button>
+                    <button class="next btn">></button>
+                </div>
+            </article>
+            <aside>
+                <h1 style="text-align: center;">Please fill out the form below to request more information about Purdue University!</h1>
+                <div class="container">
+                    <form action="/action_page.php">
+                        <!-- First Name -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="fname">First Name</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="fname" name="firstname" placeholder="Your name...">
+                            </div>
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="lname">Last Name</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="lname" name="lastname" placeholder="Your last name...">
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="email">Email</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="email" name="email" placeholder="Your email...">
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="address">Address</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="address" name="address" placeholder="1234 Street Address...">
+                            </div>
+                        </div>
+
+                        <!-- City -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="city">City</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="city" name="city" placeholder="Your city...">
+                            </div>
+                        </div>
+
+                        <!-- State -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="state">State</label>
+                            </div>
+                            <div class="col-75">
+                                <select id="state" name="state">
+                                    <!-- All 50 States -->
+                                    <option value="Placeholder">Select State...</option>
+                                    <option value="Alabama">Alabama</option>
+                                    <option value="Alaska">Alaska</option>
+                                    <option value="Arizona">Arizona</option>
+                                    <option value="Arkansas">Arkansas</option>
+                                    <option value="California">California</option>
+                                    <option value="Colorado">Colorado</option>
+                                    <option value="Connecticut">Connecticut</option>
+                                    <option value="Delaware">Delaware</option>
+                                    <option value="Florida">Florida</option>
+                                    <option value="Georgia">Georgia</option>
+                                    <option value="Hawaii">Hawaii</option>
+                                    <option value="Idaho">Idaho</option>
+                                    <option value="Illinois">Illinois</option>
+                                    <option value="Indiana">Indiana</option>
+                                    <option value="Iowa">Iowa</option>
+                                    <option value="Kansas">Kansas</option>
+                                    <option value="Kentucky">Kentucky</option>
+                                    <option value="Louisiana">Louisiana</option>
+                                    <option value="Maine">Maine</option>
+                                    <option value="Maryland">Maryland</option>
+                                    <option value="Massachusetts">Massachusetts</option>
+                                    <option value="Michigan">Michigan</option>
+                                    <option value="Minnesota">Minnesota</option>
+                                    <option value="Mississippi">Mississippi</option>
+                                    <option value="Missouri">Missouri</option>
+                                    <option value="Montana">Montana</option>
+                                    <option value="Nebraska">Nebraska</option>
+                                    <option value="Nevada">Nevada</option>
+                                    <option value="New Hampshire">New Hampshire</option>
+                                    <option value="New Jersey">New Jersey</option>
+                                    <option value="New Mexico">New Mexico</option>
+                                    <option value="New York">New York</option>
+                                    <option value="North Carolina">North Carolina</option>
+                                    <option value="North Dakota">North Dakota</option>
+                                    <option value="Ohio">Ohio</option>
+                                    <option value="Oklahoma">Oklahoma</option>
+                                    <option value="Oregon">Oregon</option>
+                                    <option value="Pennsylvania">Pennsylvania</option>
+                                    <option value="Rhode Island">Rhode Island</option>
+                                    <option value="South Carolina">South Carolina</option>
+                                    <option value="South Dakota">South Dakota</option>
+                                    <option value="Tennessee">Tennessee</option>
+                                    <option value="Texas">Texas</option>
+                                    <option value="Utah">Utah</option>
+                                    <option value="Vermont">Vermont</option>
+                                    <option value="Virginia">Virginia</option>
+                                    <option value="Washington">Washington</option>
+                                    <option value="West Virginia">West Virginia</option>
+                                    <option value="Wisconsin">Wisconsin</option>
+                                    <option value="Wyoming">Wyoming</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Zip -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="zipcode">Zip</label>
+                            </div>
+                            <div class="col-75">
+                                <input type="text" id="zipcode" name="zipcode" placeholder="Your zipcode..">
+                            </div>
+                        </div>
+
+                        <!--         
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="country">Country</label>
+                            </div>
+                            <div class="col-75">
+                                <select id="country" name="country">
+                                    <option value="australia">Australia</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="usa">USA</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="subject">Subject</label>
+                            </div>
+                            <div class="col-75">
+                                <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+                            </div>
+                        </div>
+                        -->
+
+                        <!-- Checkbox with text next to button not over it -->
+                        <div class="row">
+                            <div class="col-25">
+                                <label for="subscribe"></label>
+                            </div>
+                            <div class="col-75">
+                                <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                                I would like to receive exclusive advice, inspiration and special offers by email. You
+                                can opt out at anytime. Click here to see our privacy policy in full.
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <br>
+                        <div class="row">
+                            <input type="submit" value="Submit">
+                        </div>
+                    </form>
+                </div>
+            </aside>
+        </div>
+        <footer>
+            <h2>&copy; Purdue</h2>
+        </footer>
+    </div>
+</body>
+
+</html>
